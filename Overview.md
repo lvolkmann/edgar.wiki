@@ -33,9 +33,9 @@ EDGAR (or Eyeball the Door Grant Access upon Recognition) is a prototype IOT sys
 * Integration with social media platforms to extend data set
 * Add a user input feedback loop to further train the model
 * Adding meta features like
-* * Time of day
-* * Day of year
-* * Frequency of face detected
+  * Time of day
+  * Day of year
+  * Frequency of face detected
 * Multi face detection
 * Including confidence in notification
 * Android/ios application for user settings, feedback, history, etc
