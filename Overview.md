@@ -19,6 +19,8 @@ EDGAR (or Eyeball the Door Grant Access upon Recognition) is a prototype IOT sys
 
 ![](https://github.com/lvolkmann/edgar/blob/master/documentation/detect_live.png)
 
+![](https://github.com/lvolkmann/edgar/blob/master/documentation/Screenshot_20200511-160144.png)
+
 * Motion detection works reliably on a loop
 * If no face is detected, an empty email is sent
 * Prediction takes about 12 seconds
